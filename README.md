@@ -105,14 +105,15 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Tuấn Bách (NguyenTuanBach)
+- Mã học viên: 2A202603596
+- Lớp: L3 · Track 1 AI Product Management
+- Sản phẩm AI: Trợ lý đặt vé Nhà xe Đồng Hành (tên giả, nối tiếp [Lab 21](https://github.com/NguyenTuanBach/K5-Track1-Day21-2A202603596-NguyenTuanBach-Evaluation-as-a-new-PRD)): đọc tin nhắn Zalo của khách, trích 8 trường đặt vé và soạn câu trả lời hỏi đúng thông tin còn thiếu, để tổng đài viên nhà xe kiểm chỗ và xác nhận vé nhanh hơn.
 
 | Nhiệm vụ | File |
 |---|---|
 | 0. Đầu vào, mục tiêu và chỉ số | [`ngay-23/0-dau-vao.md`](ngay-23/0-dau-vao.md) |
+| 0. Kinh tế sản phẩm (CS9, bảng giả định lập trong Lab 23) | [`ngay-23/cs9-kinh-te-san-pham.md`](ngay-23/cs9-kinh-te-san-pham.md) |
 | 1–2. Danh sách việc theo giả thuyết, chấm điểm ưu tiên | [`ngay-23/1-danh-sach-viec.md`](ngay-23/1-danh-sach-viec.md) |
 | 3. Các mức tự động và cổng đánh giá | [`ngay-23/2-muc-tu-dong.md`](ngay-23/2-muc-tu-dong.md) |
 | 4. Bảng Bây giờ / Tiếp theo / Sau này | [`ngay-23/3-lo-trinh-ba-tang.md`](ngay-23/3-lo-trinh-ba-tang.md) |

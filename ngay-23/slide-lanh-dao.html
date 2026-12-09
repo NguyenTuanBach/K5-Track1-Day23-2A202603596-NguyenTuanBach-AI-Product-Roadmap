@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Lộ trình Trợ lý đặt vé AI · Nguyễn Tuấn Bách · 2A202603596</title>
+<style>
+  @page { size: 13.333in 7.5in; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #1a2233; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.45in 0.6in 0.35in; position: relative; page-break-after: always; overflow: hidden; }
+  .slide:last-child { page-break-after: auto; }
+  .eyebrow { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #5a6b85; margin-bottom: 6px; }
+  .verdict { background: #1a3355; color: #fff; border-radius: 10px; padding: 18px 24px; font-size: 25px; line-height: 1.35; font-weight: 600; }
+  .verdict b { color: #ffd479; }
+  .grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 14px; margin-top: 14px; }
+  .box { border: 1px solid #d5dbe5; border-radius: 10px; padding: 12px 16px; background: #f7f9fc; }
+  .box h3 { margin: 0 0 6px; font-size: 14px; text-transform: uppercase; letter-spacing: .05em; color: #2e548a; }
+  .box p, .box li { margin: 0; font-size: 16px; line-height: 1.4; }
+  .box ul { margin: 0; padding-left: 18px; }
+  .box li + li { margin-top: 4px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 1px 7px; border-radius: 4px; margin-right: 6px; color: #fff; }
+  .now { background: #2f8f5b; } .next { background: #c98a12; } .later { background: #667085; }
+  .risk { border-color: #e3b4b4; background: #fdf5f5; }
+  .risk h3 { color: #a33; }
+  .foot { position: absolute; bottom: 0.2in; left: 0.6in; right: 0.6in; font-size: 11.5px; color: #667085; display: flex; justify-content: space-between; }
+  h2 { margin: 0 0 12px; font-size: 26px; color: #1a3355; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; line-height: 1.35; }
+  th, td { border: 1px solid #d5dbe5; padding: 6px 9px; vertical-align: top; text-align: left; }
+  th { background: #1a3355; color: #fff; font-size: 14px; }
+  td:first-child { font-weight: 600; width: 13%; background: #f2f5fa; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="eyebrow">Lộ trình 12 tháng · Trợ lý đặt vé AI trên Zalo · Nhà xe Đồng Hành (tên giả)</div>
+  <div class="verdict">
+    Thử trợ lý AI đặt vé Zalo với 1 nhà xe qua Tết: tổng đài viên xử lý mỗi hội thoại <b>≤ 2,5 phút</b>, prompt đạt <b>≥ 85% ca</b>, <b>0 lỗi hứa sai vé</b>.
+    <b>Ngày 60 (12/02/2027)</b> quyết định bật Mức 1 (AI tự trả lời tin đơn giản) hay dừng.
+  </div>
+  <div class="grid">
+    <div class="box">
+      <h3>Ba việc chính</h3>
+      <ul>
+        <li><span class="tag now">Bây giờ</span>Prompt v3, bộ đề 200 ca, Mức 0 nhân viên duyệt 100% qua Tết; bật Mức 1 nếu qua cổng.</li>
+        <li><span class="tag next">Tiếp theo</span>Mức 2: AI tự trả lời, nhân viên chỉ xác nhận chỗ. Quyết định ngày 90 (14/03/2027).</li>
+        <li><span class="tag later">Sau này</span>AI giữ chỗ tạm ngoài giờ, chỉ khi nhà xe có API giữ chỗ. Chưa có ngày.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Cần gì</h3>
+      <ul>
+        <li>1 người (tôi) bán thời gian 3 tháng</li>
+        <li>Trưởng tổng đài 4 giờ mỗi tuần: chấm bộ đề, ký cổng</li>
+        <li>≈ 3,4 triệu đồng mô hình + hạ tầng cho 4.500 hội thoại</li>
+        <li>Quyền dùng tin nhắn Zalo đã ẩn danh; chủ nhà xe ký hồ sơ phân loại rủi ro trước ngày 60</li>
+      </ul>
+    </div>
+    <div class="box risk">
+      <h3>Rủi ro lớn nhất</h3>
+      <p>AI nói "xong rồi ạ" khi vé chưa được xác nhận (prompt v2 ở Lab 21 còn 1 ca như vậy), khách ra bến không có chỗ.
+      <b>Kiểm sớm:</b> 0 lỗi nghiêm trọng trên 500 hội thoại Mức 0, và cài 5% ca sai vào hàng chờ, người duyệt phải bắt ≥ 90%.</p>
+    </div>
+    <div class="box">
+      <h3>Khi nào xem lại</h3>
+      <ul>
+        <li><b>Ngày 30</b> (13/01/2027): prompt và bộ đề</li>
+        <li><b>Ngày 60</b> (12/02/2027): cổng Mức 1</li>
+        <li><b>Ngày 90</b> (14/03/2027): đi tiếp, sửa, đổi hướng hay dừng</li>
+        <li><b>Có mô hình mới:</b> chạy lại bộ đề trong 7 ngày trước khi đổi</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Nguyễn Tuấn Bách · 2A202603596 · Lab 23 · AI Product Roadmap</span><span>Số chi phí là giả định (CS9 lập trong Lab 23, tự tin 0,5). Số chất lượng đo thật ở Lab 21 (repo Public).</span></div>
+</section>
+
+<section class="slide">
+  <h2>Bảng lộ trình ba tầng</h2>
+  <table>
+    <tr><th></th><th>Bây giờ (0–3 tháng) · cam kết</th><th>Tiếp theo (3–6 tháng) · định hướng</th><th>Sau này (6–12 tháng) · khám phá</th></tr>
+    <tr><td>Việc chính</td><td>Prompt v3, bộ đề 200 ca tin thật, Mức 0 qua Tết, câu báo AI + phân loại rủi ro, nhật ký + hàng chờ duyệt</td><td>Lên Mức 2; mời nhà xe thứ 2 dùng Mức 1</td><td>AI giữ chỗ tạm 30 phút ngoài giờ; báo cáo cuối ngày mua sẵn</td></tr>
+    <tr><td>Chỉ số</td><td>≥ 85% ca, 0 lỗi nghiêm trọng (v2: 54%, 1 lỗi); ≤ 2,5 phút mỗi hội thoại; sửa &lt; 15% trên ≥ 500 hội thoại</td><td>AI tự xử lý ≥ 70%; khiếu nại sai chuyến &lt; 0,5%</td><td>Vé chốt ngoài giờ +20%; 0 lần giữ nhầm chỗ</td></tr>
+    <tr><td>Mức tự động</td><td>Mức 0 → 1</td><td>Mức 1 → 2</td><td>Mức 2 → 3 (chỉ giữ chỗ)</td></tr>
+    <tr><td>Cổng</td><td>Sửa &lt; 15% và 0 lỗi nghiêm trọng trên ≥ 500 hội thoại; ≥ 85% trên 200 ca. Trưởng nhóm SP + trưởng tổng đài ký</td><td>≥ 95% trên ≥ 500 ca; 0 lỗi nghiêm trọng trên ≥ 1.000 hội thoại. Chủ nhà xe ký</td><td>0 lần giữ nhầm trên ≥ 3.000 lượt chạy bóng</td></tr>
+    <tr><td>Kinh tế</td><td>Biên Mức 0: 22%, Mức 1: 52% (giả định CS9) → chỉ thử 1 nhà xe, Mức 0 miễn phí</td><td>Biên Mức 2: 64%, lần đầu vượt 60%; nhà xe tiết kiệm 36%</td><td>Biên Mức 3: 69%; chỉ làm nếu giữ ≥ 60%</td></tr>
+    <tr><td>Điều kiện dừng</td><td>NẾU ngày 60 dưới 85% ca, hoặc sửa ≥ 30%, hoặc trên 3 phút THÌ giữ Mức 0, không mời thêm nhà xe; ngày 90 vẫn chưa đạt THÌ dừng</td><td>Khiếu nại &gt; 0,5% trong 1 tuần hoặc 1 lỗi nghiêm trọng tới khách → lùi Mức 1 trong ngày</td><td>Nền tảng ra tính năng giữ chỗ AI miễn phí, hoặc không có API → bỏ</td></tr>
+    <tr><td>Ngày</td><td><b>Giao ngày 60 (12/02/2027)</b></td><td><b>Quyết định ngày 90 (14/03/2027)</b>; mở rộng: ngày 180</td><td>Không hứa ngày, chỉ điều kiện</td></tr>
+  </table>
+  <div class="foot"><span>Nguyễn Tuấn Bách · 2A202603596</span><span>Ngày 0 = 14/12/2026 · Chi tiết: ngay-23/3-lo-trinh-ba-tang.md</span></div>
+</section>
+
+</body>
+</html>
